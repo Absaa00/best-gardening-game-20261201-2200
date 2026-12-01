@@ -1,0 +1,11 @@
+# 12-Bed Harvest build notes — local-only ignores
+node_modules/
+npm-debug.log
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.tar.gz
+*.tgz
+dist/

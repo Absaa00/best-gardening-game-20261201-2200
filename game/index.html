@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>12-Bed Harvest — 8 Crops, 4 Seasons, 40 Days</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: #2c4a22; font-family: system-ui, sans-serif; display: flex; flex-direction: column; align-items: center; min-height: 100vh; padding: 12px; }
+  h1 { color: #fff8e7; font-size: 20px; margin-bottom: 8px; text-align: center; }
+  h1 span { color: #ffd23f; }
+  #wrap { width: min(1280px, 100%); }
+  canvas { width: 100%; height: auto; display: block; border-radius: 12px; box-shadow: 0 8px 32px rgba(0,0,0,.45); cursor: pointer; }
+  #bar { display: flex; gap: 10px; justify-content: center; margin-top: 10px; flex-wrap: wrap; }
+  #bar button { background: #fff8e7; color: #3a2c18; border: 2px solid #8d6e3f; border-radius: 8px; padding: 8px 16px; font: 700 14px system-ui, sans-serif; cursor: pointer; }
+  #bar button:hover { background: #ffd23f; }
+  p.help { color: #d8ecc8; font-size: 13px; text-align: center; margin-top: 8px; max-width: 900px; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <h1>12-BED HARVEST <span>— 8 crops · 4 seasons · 40 days · 6 quests</span></h1>
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="bar">
+    <button id="reset" type="button">New garden</button>
+    <button id="howto" type="button">How to play</button>
+  </div>
+  <p class="help" id="helptext">Buy seeds in the shop (click a seed, or press 1–8), plant them in empty beds, water with the can (W), and harvest when READY (H). Rain waters every bed for free. Sell produce to earn coins, finish 6 quests, and survive all 40 days of the year. Keyboard: arrows move, Enter uses the tool, Space ends the day.</p>
+</div>
+<script type="module" src="./src/main.js"></script>
+<script>
+  document.getElementById('howto').addEventListener('click', function () {
+    var el = document.getElementById('helptext');
+    el.style.display = el.style.display === 'none' ? 'block' : 'none';
+  });
+</script>
+</body>
+</html>
